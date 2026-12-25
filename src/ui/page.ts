@@ -166,7 +166,8 @@ a { color: inherit; text-underline-offset: 3px; }
 .terminal .bar { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); padding: var(--s-2) var(--s-4) var(--s-2) var(--s-5); border-bottom: 1px solid var(--term-rail); color: var(--term-dim); }
 .terminal .copy { min-height: 30px; padding: 0 var(--s-3); cursor: pointer; background: none; color: var(--term-ink); border: 1px solid var(--term-rail); border-radius: var(--radius); font: 500 var(--fs-micro) var(--font-mono); white-space: nowrap; }
 .terminal .copy:hover { border-color: var(--term-ink); }
-.terminal pre { margin: 0; padding: var(--s-5); overflow: auto; max-height: 410px; font: 400 var(--fs-data)/1.75 var(--font-mono); tab-size: 2; flex: 1; }
+.terminal pre { margin: 0; padding: var(--s-5) var(--s-5) var(--s-6); overflow: auto; max-height: 430px; font: 400 var(--fs-data)/1.75 var(--font-mono); tab-size: 2; flex: 1; white-space: pre-wrap; overflow-wrap: anywhere; }
+html[lang="zh"] .hero .display em { font-style: normal; border-bottom: 2px solid var(--pass); padding-bottom: 2px; }
 .terminal .c { color: var(--term-dim); }
 .terminal .k { color: var(--term-key); }
 .terminal .s { color: var(--term-str); }
@@ -266,6 +267,9 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: va
   .command .btn { flex-basis: 100%; }
   .table .bt, .table .st { display: none; }
   .table .r { width: 48px; } .table .sc { width: 64px; } .table .gr { width: 64px; }
+  .terminal .tabs { display: grid; grid-template-columns: repeat(2, 1fr); overflow-x: visible; }
+  .terminal .tab { padding: 0 var(--s-3); font-size: 11.5px; border-bottom: 1px solid var(--term-rail); text-align: left; }
+  .terminal .tab:nth-child(even) { border-right: 0; }
 }
 `;
 
@@ -396,7 +400,9 @@ export function renderAppHtml(opts: {
 <meta property="og:title" content="${esc(pageTitle)}">
 <meta property="og:description" content="${esc(pageDesc)}">
 <meta property="og:url" content="${esc(canonicalUrl)}">
+<meta property="og:image" content="${esc(siteUrl)}/og/${esc(activeDomain)}.svg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${esc(siteUrl)}/og/${esc(activeDomain)}.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -478,7 +484,7 @@ export function renderAppHtml(opts: {
     <section class="band fix" id="fixpack">
       <div class="pad">
         <p class="micro">FIX-PACK GENERATOR</p>
-        <h2 class="h2" data-i18n="fix_h2">Paste, deploy, re-audit.</h2>
+        <h2 class="h2" data-i18n="fix_h2">Paste, deploy, re&#8209;audit.</h2>
         <p class="lede" style="margin-top:8px" data-i18n="fix_lede">Deterministically built from this domain's real extracted headings, metadata, and failing checks. The robots.txt AI search policy is free forever.</p>
         <ul class="checklist" id="issuesList"></ul>
       </div>
@@ -653,7 +659,7 @@ const I18N = {
     kpi_score: "Readiness score", kpi_bots: "Critical AI search bots", kpi_ssr: "SSR HTML density", kpi_edge: "Edge WAF parity",
     pillars_title: "5-pillar diagnostic", bots_title: "18 AI crawlers (robots.txt + edge WAF)",
     badge_label: "Embeddable README badge", btn_copy_badge: "Copy Markdown badge", btn_copy_link: "Copy report link",
-    fix_h2: "Paste, deploy, re-audit.",
+    fix_h2: "Paste, deploy, re\u2011audit.",
     fix_lede: "Deterministically built from this domain's real extracted headings, metadata, and failing checks. The robots.txt AI search policy is free forever.",
     pro_truncated: "Preview truncated · unlock full tailored Fix-Pack ($19 one-time)",
     rec_stack: "Recommended remediation stack for failing checks",
@@ -702,6 +708,7 @@ let selectedIntent = "fixpack";
 
 function applyLang() {
   const dict = I18N[lang] || I18N.en;
+  document.documentElement.lang = lang;
   $("#langToggle").textContent = dict.toggle;
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const k = el.getAttribute("data-i18n");
@@ -747,6 +754,7 @@ function renderTerminal(idx) {
     t.tabIndex = j === idx ? 0 : -1;
   });
   const item = getTabContent(idx);
+  $("#termPanel").setAttribute("aria-labelledby", "tab" + idx);
   $("#termPath").textContent = item.path;
   $("#termCode").innerHTML = highlightCode(item.code);
   $("#lockedBar").hidden = !item.locked;
@@ -868,6 +876,7 @@ async function runAudit(target, pushState = true, licenseKey = "") {
     if (pushState && history.pushState) {
       history.pushState({}, "", "/r/" + encodeURIComponent(data.report.domain));
     }
+    document.title = data.report.domain + " scored " + data.report.score + "/100 (" + data.report.grade + ") — CitePulse AI Search Audit";
   } catch (err) {
     $("#auditHint").textContent = "ERROR: " + (err.message || String(err));
   } finally {
