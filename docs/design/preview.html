@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CitePulse — AI citation readiness audit (design preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .nav { display: flex; justify-content: space-between; align-items: center; gap: var(--s-4); min-height: 56px; padding: 0 var(--gutter); }
+  .brand { font-weight: 600; letter-spacing: -0.02em; text-decoration: none; }
+  .nav nav { display: flex; gap: var(--s-5); font-size: var(--fs-small); color: var(--ink-2); }
+  .nav nav a { text-decoration: none; }
+  .hero { padding-block: var(--s-8) var(--s-7); }
+  .hero .display { max-width: 15ch; margin: var(--s-4) 0; }
+  .hero .command { margin-top: var(--s-6); }
+  .hint { margin-top: var(--s-3); }
+
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .kpi { padding: var(--s-5) var(--gutter); border-left: var(--line); }
+  .kpi:first-child { border-left: 0; }
+  .kpi b { display: block; margin: var(--s-2) 0; font: 500 var(--fs-kpi)/1.1 var(--font-mono); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+  .kpi b small { font-size: 14px; letter-spacing: 0; color: var(--ink-3); font-weight: 400; }
+
+  .split { display: grid; grid-template-columns: 5fr 7fr; }
+  .split > * { min-width: 0; }
+  .split > * + * { border-left: var(--line); }
+  .col-head { display: flex; justify-content: space-between; gap: var(--s-3); padding: var(--s-4) var(--gutter); border-bottom: var(--line); }
+
+  .pillar { padding: var(--s-4) var(--gutter); border-bottom: var(--line); }
+  .pillar:last-child { border-bottom: 0; }
+  .pillar .row { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-3); }
+  .meter { height: 2px; background: var(--rail); margin: var(--s-2) 0; }
+  .meter i { display: block; height: 100%; background: currentColor; }
+  .pillar p { font-size: var(--fs-small); color: var(--ink-2); margin-top: var(--s-2); }
+  .pillar .meter.pass { color: var(--pass); } .pillar .meter.warn { color: var(--warn); } .pillar .meter.fail { color: var(--fail); }
+
+  .bots { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); }
+  .bots li { display: flex; justify-content: space-between; align-items: center; gap: var(--s-2); min-width: 0; padding: 10px var(--s-4); border-bottom: var(--line); }
+  .bots li:nth-child(even) { border-left: var(--line); }
+  .bots li.blocked { background: var(--fail-tint); }
+  .bots .name { min-width: 0; }
+  .bots .name span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .bots .how { font-size: var(--fs-micro); color: var(--ink-3); }
+  .note { padding: var(--s-4) var(--gutter); font-size: var(--fs-small); color: var(--ink-2); }
+
+  .fix { display: grid; grid-template-columns: 4fr 8fr; }
+  .fix > * { min-width: 0; }
+  .checklist { list-style: none; margin: var(--s-5) 0 0; padding: 0; }
+  .checklist li { display: flex; justify-content: space-between; gap: var(--s-3); padding: var(--s-3) 0; border-top: var(--line); font-size: var(--fs-small); }
+  .locked { padding: var(--s-4) var(--s-5) var(--s-5); border-top: 1px dashed var(--term-rail); color: var(--term-dim); display: flex; justify-content: space-between; align-items: center; gap: var(--s-4); flex-wrap: wrap; }
+  .locked[hidden] { display: none; }
+  .locked .btn { background: var(--panel); color: var(--ink); border-color: var(--panel); }
+
+  .tools { display: flex; gap: var(--s-2); flex-wrap: wrap; }
+  .table .r { width: 72px; } .table .sc { width: 92px; } .table .gr { width: 72px; } .table .bt { width: 100px; } .table .st { width: 130px; }
+
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: var(--line); }
+  .plan { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-3); padding: var(--s-6) var(--gutter); }
+  .plan + .plan { border-left: var(--line); }
+  .plan.primary { background: var(--panel); }
+  .price { font: 500 var(--fs-h2)/1 var(--font-mono); letter-spacing: -0.04em; }
+  .price small { font-size: var(--fs-data); letter-spacing: 0; color: var(--ink-3); }
+  .plan p { font-size: var(--fs-small); color: var(--ink-2); flex: 1; }
+  .lead { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); padding: var(--s-5) var(--gutter); }
+  .lead .field { flex: 1 1 240px; }
+  footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--s-3); padding: var(--s-5) var(--gutter) var(--s-7); }
+
+  @media (max-width: 900px) {
+    .split, .fix, .plans { grid-template-columns: minmax(0, 1fr); }
+    .split > * + *, .plan + .plan { border-left: 0; border-top: var(--line); }
+    .kpis { grid-template-columns: repeat(2, 1fr); }
+    .kpi:nth-child(odd) { border-left: 0; }
+    .kpi:nth-child(n+3) { border-top: var(--line); }
+  }
+  @media (max-width: 640px) {
+    .nav nav a:not(:last-child) { display: none; }
+    .bots { grid-template-columns: minmax(0, 1fr); }
+    .bots li:nth-child(even) { border-left: 0; }
+    .command { flex-wrap: wrap; }
+    .command .field { width: 0; }
+    .command .btn { flex-basis: 100%; }
+    .table .bt, .table .st { display: none; }
+    .table .r { width: 52px; } .table .sc { width: 64px; } .table .gr { width: 64px; }
+  }
+</style>
+</head>
+<body>
+<div class="frame">
+
+  <header class="band nav">
+    <a class="brand" href="#top">CitePulse</a>
+    <nav aria-label="Primary">
+      <a href="#report">Report</a><a href="#fixpack">Fix-Pack</a><a href="#leaderboard">Leaderboard</a><a href="#pricing">Pricing</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="band pad hero">
+      <p class="micro">AI search visibility audit · 18 crawlers · 5 pillars</p>
+      <h1 class="display">Can AI search actually <em>cite</em> your site?</h1>
+      <p class="lede">Audit whether ChatGPT, Perplexity, Claude and Google AI can crawl, parse and cite your pages — in 3 seconds, from Cloudflare's edge.</p>
+      <form class="command" id="audit">
+        <label class="prefix mono" for="url">https://</label>
+        <input class="field" id="url" value="lumenbase.example" autocomplete="off" spellcheck="false" required>
+        <button class="btn" type="submit">Run audit</button>
+      </form>
+      <p class="hint micro" id="hint" role="status">Design preview · all audit figures are sample data</p>
+    </section>
+
+    <section class="band kpis" id="report" aria-label="Audit summary">
+      <div class="kpi"><span class="micro">Readiness score</span><b>63<small> /100</small></b><span class="status warn">GRADE C</span></div>
+      <div class="kpi"><span class="micro">AI crawlers</span><b>13<small> /18</small></b><span class="status fail">5 BLOCKED</span></div>
+      <div class="kpi"><span class="micro">SSR density</span><b>1,284<small> words</small></b><span class="status pass">RAW HTML OK</span></div>
+      <div class="kpi"><span class="micro">Edge latency</span><b>142<small> ms</small></b><span class="status pass">HTTP 200</span></div>
+    </section>
+
+    <section class="band split">
+      <div>
+        <div class="col-head"><h2 class="h3">5-pillar diagnostic</h2><span class="micro target">lumenbase.example</span></div>
+        <div id="pillars"></div>
+      </div>
+      <div>
+        <div class="col-head"><h2 class="h3">18 AI crawlers</h2><span class="micro">13 allow · 5 block</span></div>
+        <ul class="bots" id="bots"></ul>
+        <p class="note">PerplexityBot passes <span class="mono">robots.txt</span> but receives <span class="mono">403</span> at the edge. Check WAF rules before editing crawl policy.</p>
+      </div>
+    </section>
+
+    <section class="band fix" id="fixpack">
+      <div class="pad">
+        <p class="micro">Fix-Pack</p>
+        <h2 class="h2">Paste, deploy, re-audit.</h2>
+        <p class="lede">Generated from this site's title, headings and detected gaps. The <span class="mono">robots.txt</span> policy is free.</p>
+        <ul class="checklist">
+          <li>Unblock crawlers in robots.txt<span class="status fail">BLOCK</span></li>
+          <li>Allow verified bots through WAF<span class="status fail">403</span></li>
+          <li>Add Organization + FAQPage<span class="status fail">MISS</span></li>
+          <li>Publish /llms.txt<span class="status fail">MISS</span></li>
+          <li>Set canonical URL<span class="status pass">PASS</span></li>
+        </ul>
+      </div>
+      <div class="terminal">
+        <div class="tabs" role="tablist" aria-label="Fix-Pack files">
+          <button class="tab" role="tab" id="t0" aria-controls="panel" aria-selected="true">robots.txt</button>
+          <button class="tab" role="tab" id="t1" aria-controls="panel" aria-selected="false" tabindex="-1">json-ld</button>
+          <button class="tab" role="tab" id="t2" aria-controls="panel" aria-selected="false" tabindex="-1">llms.txt</button>
+          <button class="tab" role="tab" id="t3" aria-controls="panel" aria-selected="false" tabindex="-1">waf-guide</button>
+        </div>
+        <div id="panel" role="tabpanel" aria-labelledby="t0">
+          <div class="bar"><span class="mono" id="path"></span><button class="copy" id="copy" type="button">Copy</button></div>
+          <pre tabindex="0"><code id="code"></code></pre>
+          <div class="locked" id="locked" hidden><span class="mono">Preview truncated · full file in Pro</span><a class="btn" href="#pricing">Unlock — $19</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="leaderboard">
+      <div class="section-head">
+        <div><p class="micro">Leaderboard · refreshes every 12h</p><h2 class="h2">25 startups, ranked by AI readiness</h2><p class="micro">Illustrative scores — not real audit results</p></div>
+        <div class="tools">
+          <label class="sr-only" for="q">Filter domains</label>
+          <input class="field" id="q" type="search" placeholder="filter domain">
+          <button class="btn ghost" type="button" id="sort">Score ↓</button>
+        </div>
+      </div>
+      <table class="table mono">
+        <thead><tr class="micro"><th class="r">Rank</th><th>Domain</th><th class="num sc">Score</th><th class="gr">Grade</th><th class="bt num">Bots</th><th class="st">llms.txt</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </section>
+
+    <section id="pricing">
+      <div class="section-head"><h2 class="h2">Fix it once, or keep watch.</h2><p class="micro">Full diagnostics stay free</p></div>
+      <div class="plans">
+        <div class="plan primary"><h3 class="h3">Pro Fix-Pack</h3><div class="price">$19 <small>one-time</small></div><p>Full JSON-LD, FAQ and llms.txt export as a zip bundle, plus a two-way competitor diff.</p><button class="btn" data-intent="fixpack">Get the Fix-Pack</button></div>
+        <div class="plan"><h3 class="h3">Drift Monitor</h3><div class="price">$29 <small>/month</small></div><p>Weekly re-audit that flags new blocks, WAF changes and schema regressions.</p><button class="btn ghost" data-intent="monitor">Start monitoring</button></div>
+        <div class="plan"><h3 class="h3">Done-For-You</h3><div class="price">$299 <small>setup</small></div><p>We implement the GEO fixes on your site and verify them with a fresh audit.</p><button class="btn ghost" data-intent="dfy">Book setup</button></div>
+      </div>
+      <form class="lead band" id="lead">
+        <label class="micro" for="email">Waitlist · <span id="intent">fixpack</span></label>
+        <input class="field" id="email" type="email" placeholder="you@company.com" required>
+        <button class="btn" type="submit">Notify me</button>
+        <span class="mono dim" id="leadmsg" role="status"></span>
+      </form>
+    </section>
+  </main>
+
+  <footer class="micro"><span>CitePulse · citepulse.wyb-iiqe.workers.dev</span><span>Deterministic checks · Sample preview</span></footer>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+let domain = 'lumenbase.example';
+
+/* [name, score, max, state, word, finding] */
+$('#pillars').innerHTML = [
+  ['AI bot access', 20, 30, 'warn', 'WARN', '4 crawlers disallowed in robots.txt, 1 challenged by WAF (403).'],
+  ['Server rendering', 22, 25, 'pass', 'PASS', '1,284 visible words in raw HTML; no empty app shell.'],
+  ['Entity & schema graph', 6, 20, 'fail', 'MISS', 'WebSite found. Organization, Product and FAQPage absent.'],
+  ['Citation extractability', 12, 15, 'pass', 'PASS', 'H1, canonical and OpenGraph present; few question-style H2s.'],
+  ['Agent readiness', 3, 10, 'fail', 'MISS', '/llms.txt returns an HTML page with status 200. Sitemap OK.']
+].map(([n, s, m, c, w, f]) => `<div class="pillar"><div class="row"><h3 class="h3">${n}</h3><span class="mono">${s}/${m}</span></div>
+<div class="meter ${c}"><i style="width:${s / m * 100}%"></i></div><span class="status ${c}">${w}</span><p>${f}</p></div>`).join('');
+
+/* 0 = allowed; otherwise the evidence for the block. "token" = robots-only control, no request of its own */
+$('#bots').innerHTML = [
+  ['OAI-SearchBot',0],['GPTBot','robots'],['ChatGPT-User',0],['ClaudeBot','robots'],['PerplexityBot','403'],['Google-Extended',0,'token'],
+  ['Applebot-Extended',0,'token'],['Amazonbot',0],['Meta-ExternalAgent','robots'],['Bytespider','robots'],['CCBot','robots'],['DeepSeekBot',0],
+  ['Cohere-ai',0],['Diffbot',0],['YouBot',0],['DuckAssistBot',0],['MistralAI-User',0],['PhindBot',0]
+].map(([n, b, t]) => `<li class="${b ? 'blocked' : ''}"><div class="name mono"><span>${n}</span><span class="how">${b === '403' ? 'edge · HTTP 403' : b ? 'robots.txt disallow' : t ? 'robots token' : 'HTTP 200'}</span></div><span class="status ${b ? 'fail' : 'pass'}">${b ? 'BLOCK' : 'ALLOW'}</span></li>`).join('');
+
+/* Fix-Pack files. Pro files hold only the free preview lines. */
+const files = [
+  ['/robots.txt', false, d => `# AI search and user-triggered fetchers
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+Allow: /
+
+# Model training crawlers: your policy choice.
+# Change to "Disallow: /" to opt out.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://${d}/sitemap.xml`],
+  ['<head> · application/ld+json', true, d => `{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://${d}/#org",
+      "name": "Lumenbase",
+      "url": "https://${d}/"`],
+  ['/llms.txt', true, d => `# Lumenbase
+
+> Product analytics for small SaaS teams.
+
+## Docs
+- [Quickstart](https://${d}/docs/quickstart)`],
+  ['Cloudflare WAF checklist', true, () => `# 1. Security → Events: filter by user agent "PerplexityBot"
+# 2. Identify the rule that issued the 403`]
+];
+const tabs = [...document.querySelectorAll('[role=tab]')];
+let current = 0;
+function show(i) {
+  current = i;
+  tabs.forEach((t, j) => { t.setAttribute('aria-selected', i === j); t.tabIndex = i === j ? 0 : -1; });
+  const [path, pro, body] = files[i];
+  $('#path').textContent = path;
+  $('#panel').setAttribute('aria-labelledby', 't' + i);
+  $('#locked').hidden = !pro;
+  $('#copy').textContent = pro ? 'Copy preview' : 'Copy';
+  $('#code').innerHTML = esc(body(domain)).split('\n').map(l =>
+    l.startsWith('#') ? `<span class="c">${l}</span>` :
+    l.replace(/^(\s*)("[^"]+"|User-agent|Allow|Disallow|Sitemap):/, '$1<span class="k">$2</span>:')
+     .replace(/: ("[^"]*")/, ': <span class="s">$1</span>')).join('\n');
+}
+tabs.forEach((t, i) => {
+  t.onclick = () => show(i);
+  t.onkeydown = e => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (!step) return;
+    const n = (i + step + tabs.length) % tabs.length;
+    show(n); tabs[n].focus();
+  };
+});
+$('#copy').onclick = async () => {
+  let msg = 'Copied';
+  try { await navigator.clipboard.writeText(files[current][2](domain)); }
+  catch { getSelection().selectAllChildren($('#code')); msg = 'Selected · press ⌘C'; }
+  $('#copy').textContent = msg;
+  setTimeout(() => show(current), 1600);
+};
+
+/* Leaderboard: illustrative [domain, score, botsAllowed, hasLlms] */
+const board = [
+  ['cloudflare.com',96,18,1],['stripe.com',94,18,1],['vercel.com',93,18,1],['supabase.com',91,18,1],['resend.com',90,18,1],
+  ['anthropic.com',88,17,1],['posthog.com',87,18,1],['linear.app',86,17,1],['cursor.com',84,17,1],['dub.co',83,18,1],
+  ['polar.sh',82,18,1],['cal.com',81,18,1],['elevenlabs.io',79,16,1],['replicate.com',77,17,0],['huggingface.co',76,16,0],
+  ['perplexity.ai',74,15,1],['openai.com',73,15,0],['raycast.com',71,17,0],['sentry.io',70,16,1],['shopify.com',68,15,0],
+  ['webflow.com',66,15,0],['framer.com',64,16,0],['notion.so',61,13,0],['gumroad.com',55,14,0],['figma.com',52,11,0]
+].map((r, i) => [...r, i + 1]);
+const grade = s => s >= 93 ? 'A+' : s >= 85 ? 'A' : s >= 75 ? 'B' : s >= 60 ? 'C' : s >= 45 ? 'D' : 'F';
+let desc = true;
+function renderBoard() {
+  const q = $('#q').value.trim().toLowerCase();
+  const list = board.filter(r => r[0].includes(q)).sort((a, b) => desc ? a[4] - b[4] : b[4] - a[4]);
+  $('#rows').innerHTML = list.map(([d, s, b, l, rank]) => {
+    const c = s >= 75 ? 'pass' : s >= 60 ? 'warn' : 'fail';
+    return `<tr><td class="r dim">${String(rank).padStart(2, '0')}</td><td>${d}</td><td class="num sc">${s}</td><td class="gr"><span class="status ${c}">${grade(s)}</span></td><td class="bt num">${b}/18</td><td class="st"><span class="status ${l ? 'pass' : 'fail'}">${l ? 'PASS' : 'MISS'}</span></td></tr>`;
+  }).join('') || '<tr><td colspan="6" class="dim">No matching domain. Run an audit above to add one.</td></tr>';
+}
+$('#q').oninput = renderBoard;
+$('#sort').onclick = () => { desc = !desc; $('#sort').textContent = desc ? 'Score ↓' : 'Score ↑'; renderBoard(); };
+
+$('#audit').onsubmit = e => {
+  e.preventDefault();
+  const v = $('#url').value.trim().replace(/^https?:\/\//i, '').split(/[/?#]/)[0].toLowerCase();
+  if (!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(v)) { $('#hint').textContent = 'Enter a domain such as example.com'; return; }
+  domain = v;
+  $('#url').value = v;
+  document.querySelectorAll('.target').forEach(el => el.textContent = v);
+  $('#hint').textContent = `Preview only · no request sent · sample figures shown for ${v}`;
+  show(current);
+};
+document.querySelectorAll('[data-intent]').forEach(b => b.onclick = () => {
+  $('#intent').textContent = b.dataset.intent;
+  $('#email').focus();
+});
+$('#lead').onsubmit = e => { e.preventDefault(); $('#leadmsg').textContent = 'Preview only · nothing was sent'; };
+
+show(0);
+renderBoard();
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "citepulse",
+  "main": "src/worker.ts",
+  "compatibility_date": "2025-12-01",
+  "kv_namespaces": [
+    {
+      "binding": "CITEPULSE_KV",
+      "id": "763703ee1ebc47dd92b397d118bac8ed"
+    }
+  ],
+  "triggers": {
+    "crons": ["0 */12 * * *"]
+  }
+}
