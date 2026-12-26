@@ -21,11 +21,11 @@ export const MONETIZATION_CONFIG = {
   // 1) Primary Impulse Offer: $19 One-Time Full Fix-Pack + Competitor 3-Way Diff
   // Plug in your Stripe Payment Link, Polar.sh, or Gumroad URL here:
   fixPackPrice: "$19",
-  fixPackCheckoutUrl: "", // e.g. "https://buy.stripe.com/..." or "https://polar.sh/..."
+  fixPackCheckoutUrl: "https://buy.polar.sh/polar_cl_pWpUA1DaNppLKvbi5pTv0QCJCzkrhEhtndT4D3bVbMz",
 
   // 2) Recurring Offer: $29/mo Weekly Drift Monitor + Slack/Email Alerts
   monitorPrice: "$29/mo",
-  monitorCheckoutUrl: "", // e.g. "https://buy.stripe.com/..."
+  monitorCheckoutUrl: "https://buy.polar.sh/polar_cl_KfAPbgVNLGNUwtd1ukZhhTHptQyjf3IXxPP6D0oKaZv",
 
   // 3) High-Ticket B2B Agency Offer: $299 Done-For-You GEO & Edge Setup
   dfyPrice: "$299",
