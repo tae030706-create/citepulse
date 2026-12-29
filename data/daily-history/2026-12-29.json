@@ -1,0 +1,1949 @@
+{
+  "generatedAt": "2026-12-29T03:56:03.848Z",
+  "totalAudited": 33,
+  "stats": {
+    "avgScore": 81,
+    "wafBlockedCount": 0,
+    "missingLlmsTxtCount": 11,
+    "missingJsonLdCount": 13,
+    "csrShellCount": 2,
+    "criticalBotBlockedCount": 1
+  },
+  "entries": [
+    {
+      "domain": "wordle2.org",
+      "category": "Show HN Launch",
+      "score": 97,
+      "grade": "A+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 868,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "WebSite",
+        "SoftwareApplication",
+        "Offer",
+        "FAQPage"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Free Wordle Unlimited — Play 5-Letter Puzzles | Wordle2",
+      "auditedAt": "2026-12-29T03:56:02.806Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 20,
+          "maxScore": 20,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 15,
+          "maxScore": 15,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "supabase.com",
+      "category": "Database",
+      "score": 96,
+      "grade": "A+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1321,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "PostalAddress"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Supabase | The Postgres Development Platform",
+      "auditedAt": "2026-12-29T03:55:59.934Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 17,
+          "maxScore": 20,
+          "pct": 85,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 14,
+          "maxScore": 15,
+          "pct": 93,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "cal.com",
+      "category": "Scheduling",
+      "score": 95,
+      "grade": "A+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1964,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "SoftwareApplication",
+        "Offer"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Cal.com | Scheduling Software for Online Bookings",
+      "auditedAt": "2026-12-29T03:56:01.089Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 17,
+          "maxScore": 20,
+          "pct": 85,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "elevenlabs.io",
+      "category": "AI Audio",
+      "score": 95,
+      "grade": "A+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 962,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Person"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
+      "auditedAt": "2026-12-29T03:56:00.904Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 17,
+          "maxScore": 20,
+          "pct": 85,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "resend.com",
+      "category": "DevTools",
+      "score": 95,
+      "grade": "A+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 2199,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ImageObject",
+        "Person",
+        "ContactPoint"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Resend · Email for developers",
+      "auditedAt": "2026-12-29T03:56:00.299Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 17,
+          "maxScore": 20,
+          "pct": 85,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "buildwithchorus.com",
+      "category": "Show HN Launch",
+      "score": 93,
+      "grade": "A+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 3198,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Chorus: multiplayer agentic engineering",
+      "auditedAt": "2026-12-29T03:56:02.713Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 14,
+          "maxScore": 20,
+          "pct": 70,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 14,
+          "maxScore": 15,
+          "pct": 93,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "cloudflare.com",
+      "category": "Cloud & Edge",
+      "score": 93,
+      "grade": "A+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 735,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "SearchAction",
+        "WebPage"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Cloudflare: Build for the agent era",
+      "auditedAt": "2026-12-29T03:55:59.946Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 14,
+          "maxScore": 20,
+          "pct": 70,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 14,
+          "maxScore": 15,
+          "pct": 93,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "notion.so",
+      "category": "Productivity",
+      "score": 93,
+      "grade": "A+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 516,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "Offer"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "A shared brain for your team and agents | Notion",
+      "auditedAt": "2026-12-29T03:56:02.170Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 17,
+          "maxScore": 20,
+          "pct": 85,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 8,
+          "maxScore": 10,
+          "pct": 80,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "vercel.com",
+      "category": "Cloud & Edge",
+      "score": 93,
+      "grade": "A+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 655,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ImageObject",
+        "Person",
+        "ContactPoint"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Agentic Infrastructure - Vercel",
+      "auditedAt": "2026-12-29T03:55:59.920Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 17,
+          "maxScore": 20,
+          "pct": 85,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 11,
+          "maxScore": 15,
+          "pct": 73,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "cursor.com",
+      "category": "AI DevTools",
+      "score": 92,
+      "grade": "A",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 663,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "AI Coding Agent for Building Ambitious Software | Cursor",
+      "auditedAt": "2026-12-29T03:56:00.447Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 14,
+          "maxScore": 20,
+          "pct": 70,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "lowlatencykit.com",
+      "category": "Show HN Launch",
+      "score": 91,
+      "grade": "A",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1260,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "SoftwareApplication",
+        "Offer",
+        "FAQPage",
+        "Question"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Self-hosted WebRTC video for remote inspection and field support — Low-Latency Kit",
+      "auditedAt": "2026-12-29T03:56:03.107Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 16,
+          "maxScore": 20,
+          "pct": 80,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "polar.sh",
+      "category": "Payments",
+      "score": 91,
+      "grade": "A",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1310,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "PostalAddress"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Polar — A billing platform for the intelligence era | Polar",
+      "auditedAt": "2026-12-29T03:56:01.352Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 14,
+          "maxScore": 20,
+          "pct": 70,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 15,
+          "maxScore": 15,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "dub.co",
+      "category": "Marketing",
+      "score": 90,
+      "grade": "A",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1254,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint",
+        "PostalAddress",
+        "Person"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Dub - The Modern Link Attribution Platform",
+      "auditedAt": "2026-12-29T03:56:00.759Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 15,
+          "maxScore": 20,
+          "pct": 75,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "webflow.com",
+      "category": "Design",
+      "score": 90,
+      "grade": "A",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 2148,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ImageObject",
+        "Person",
+        "OrganizationRole"
+      ],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "Webflow: The agentic web platform for modern businesses",
+      "auditedAt": "2026-12-29T03:56:01.959Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 17,
+          "maxScore": 20,
+          "pct": 85,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 15,
+          "maxScore": 15,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 3,
+          "maxScore": 10,
+          "pct": 30,
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "domain": "raycast.com",
+      "category": "Productivity",
+      "score": 87,
+      "grade": "A",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1340,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ImageObject",
+        "WebSite"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Raycast - Your shortcut to everything",
+      "auditedAt": "2026-12-29T03:56:01.047Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 14,
+          "maxScore": 20,
+          "pct": 70,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 11,
+          "maxScore": 15,
+          "pct": 73,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "sentry.io",
+      "category": "DevTools",
+      "score": 87,
+      "grade": "A",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 350,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "WebPage",
+        "Organization",
+        "PostalAddress",
+        "SoftwareApplication"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": false,
+      "title": "Application Performance Monitoring & Error Tracking Software | Sentry",
+      "auditedAt": "2026-12-29T03:56:02.244Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 17,
+          "maxScore": 20,
+          "pct": 85,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 11,
+          "maxScore": 15,
+          "pct": 73,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 7,
+          "maxScore": 10,
+          "pct": 70,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "figma.com",
+      "category": "Design",
+      "score": 86,
+      "grade": "A",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 9,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 640,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "ContactPoint"
+      ],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "Figma: The collaborative canvas for design, code, and AI",
+      "auditedAt": "2026-12-29T03:56:02.491Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 28,
+          "maxScore": 30,
+          "pct": 93,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 14,
+          "maxScore": 20,
+          "pct": 70,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 14,
+          "maxScore": 15,
+          "pct": 93,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "anthropic.com",
+      "category": "AI Lab",
+      "score": 82,
+      "grade": "B+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 316,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization"
+      ],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "Home \\ Anthropic",
+      "auditedAt": "2026-12-29T03:56:00.454Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 14,
+          "maxScore": 20,
+          "pct": 70,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 11,
+          "maxScore": 15,
+          "pct": 73,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "gumroad.com",
+      "category": "Commerce",
+      "score": 82,
+      "grade": "B+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 648,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": false,
+      "title": "Earn your first dollar online with Gumroad",
+      "auditedAt": "2026-12-29T03:56:01.306Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 14,
+          "maxScore": 20,
+          "pct": 70,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 9,
+          "maxScore": 15,
+          "pct": 60,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 7,
+          "maxScore": 10,
+          "pct": 70,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "linear.app",
+      "category": "DevTools",
+      "score": 81,
+      "grade": "B+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 734,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Linear – Plan, build, and review software",
+      "auditedAt": "2026-12-29T03:55:59.954Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "theseatview.com",
+      "category": "Show HN Launch",
+      "score": 81,
+      "grade": "B+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 270,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "WebSite"
+      ],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "The Seat View | See the screen from any movie theatre seat",
+      "auditedAt": "2026-12-29T03:56:03.745Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 19,
+          "maxScore": 25,
+          "pct": 76,
+          "status": "warn"
+        },
+        {
+          "id": "schema",
+          "score": 14,
+          "maxScore": 20,
+          "pct": 70,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "stripe.com",
+      "category": "Fintech",
+      "score": 78,
+      "grade": "B+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1709,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": false,
+      "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+      "auditedAt": "2026-12-29T03:55:59.880Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 7,
+          "maxScore": 10,
+          "pct": 70,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "startupclosure.com",
+      "category": "Show HN Launch",
+      "score": 77,
+      "grade": "B",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1225,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "Startup Closure | Close your startup with confidence",
+      "auditedAt": "2026-12-29T03:56:02.766Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 14,
+          "maxScore": 15,
+          "pct": 93,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "huggingface.co",
+      "category": "AI Infra",
+      "score": 76,
+      "grade": "B",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 626,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "Hugging Face – The AI community building the future.",
+      "auditedAt": "2026-12-29T03:56:01.150Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "replicate.com",
+      "category": "AI Infra",
+      "score": 76,
+      "grade": "B",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 2044,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Replicate - Run AI with an API",
+      "auditedAt": "2026-12-29T03:56:01.328Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 2,
+          "maxScore": 20,
+          "pct": 10,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 12,
+          "maxScore": 15,
+          "pct": 80,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "shopify.com",
+      "category": "Commerce",
+      "score": 76,
+      "grade": "B",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 204,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Shopify: The All-in-One Commerce Platform for Businesses - Shopify",
+      "auditedAt": "2026-12-29T03:56:02.048Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 22,
+          "maxScore": 25,
+          "pct": 88,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 11,
+          "maxScore": 15,
+          "pct": 73,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "openai.com",
+      "category": "AI Lab",
+      "score": 73,
+      "grade": "B",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 599,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "OpenAI | Research & Deployment",
+      "auditedAt": "2026-12-29T03:56:00.198Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 10,
+          "maxScore": 15,
+          "pct": 67,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "framer.com",
+      "category": "Design",
+      "score": 69,
+      "grade": "C",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 3187,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Framer: Free website builder and AI design agent",
+      "auditedAt": "2026-12-29T03:56:01.452Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 19,
+          "maxScore": 25,
+          "pct": 76,
+          "status": "warn"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 7,
+          "maxScore": 15,
+          "pct": 47,
+          "status": "fail"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "testflight.apple.com",
+      "category": "Show HN Launch",
+      "score": 69,
+      "grade": "C",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 3312,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": false,
+      "title": "TestFlight - Apple",
+      "auditedAt": "2026-12-29T03:56:02.782Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 1,
+          "maxScore": 20,
+          "pct": 5,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 13,
+          "maxScore": 15,
+          "pct": 87,
+          "status": "pass"
+        },
+        {
+          "id": "agent",
+          "score": 0,
+          "maxScore": 10,
+          "pct": 0,
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "domain": "cowork.fm",
+      "category": "Show HN Launch",
+      "score": 64,
+      "grade": "C",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 296,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "cowork.fm: work alone, together",
+      "auditedAt": "2026-12-29T03:56:03.441Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 19,
+          "maxScore": 25,
+          "pct": 76,
+          "status": "warn"
+        },
+        {
+          "id": "schema",
+          "score": 1,
+          "maxScore": 20,
+          "pct": 5,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 9,
+          "maxScore": 15,
+          "pct": 60,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "posthog.com",
+      "category": "Analytics",
+      "score": 64,
+      "grade": "C",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 6092,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "",
+      "auditedAt": "2026-12-29T03:56:00.728Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 19,
+          "maxScore": 25,
+          "pct": 76,
+          "status": "warn"
+        },
+        {
+          "id": "schema",
+          "score": 1,
+          "maxScore": 20,
+          "pct": 5,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 4,
+          "maxScore": 15,
+          "pct": 27,
+          "status": "fail"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "perplexity.ai",
+      "category": "AI Search",
+      "score": 43,
+      "grade": "F",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1,
+      "suspectedCsrShell": true,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "Perplexity",
+      "auditedAt": "2026-12-29T03:56:00.335Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 0,
+          "maxScore": 25,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 5,
+          "maxScore": 15,
+          "pct": 33,
+          "status": "fail"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "hledger.gru.fi",
+      "category": "Show HN Launch",
+      "score": 33,
+      "grade": "F",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 1,
+      "suspectedCsrShell": true,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": false,
+      "title": "hledger-anywhere",
+      "auditedAt": "2026-12-29T03:56:03.683Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 0,
+          "maxScore": 25,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "schema",
+          "score": 0,
+          "maxScore": 20,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 3,
+          "maxScore": 15,
+          "pct": 20,
+          "status": "fail"
+        },
+        {
+          "id": "agent",
+          "score": 0,
+          "maxScore": 10,
+          "pct": 0,
+          "status": "fail"
+        }
+      ]
+    }
+  ]
+}
