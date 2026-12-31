@@ -1,137 +1,15 @@
 {
-  "generatedAt": "2026-12-30T02:44:44.631Z",
+  "generatedAt": "2026-12-31T02:44:39.849Z",
   "totalAudited": 33,
   "stats": {
-    "avgScore": 78,
-    "wafBlockedCount": 2,
-    "missingLlmsTxtCount": 10,
-    "missingJsonLdCount": 13,
-    "csrShellCount": 4,
-    "criticalBotBlockedCount": 2
+    "avgScore": 74,
+    "wafBlockedCount": 1,
+    "missingLlmsTxtCount": 13,
+    "missingJsonLdCount": 15,
+    "csrShellCount": 6,
+    "criticalBotBlockedCount": 3
   },
   "entries": [
-    {
-      "domain": "referencechecker.app",
-      "category": "Show HN Launch",
-      "score": 100,
-      "grade": "A+",
-      "httpStatus": 200,
-      "botHttpStatus": 200,
-      "wafBlockedAiBot": false,
-      "criticalBotsAllowed": 10,
-      "criticalBotsTotal": 10,
-      "visibleWordCount": 2297,
-      "suspectedCsrShell": false,
-      "hasJsonLd": true,
-      "jsonLdTypes": [
-        "WebPage",
-        "Organization",
-        "WebApplication",
-        "Offer"
-      ],
-      "hasLlmsTxt": true,
-      "hasSitemapXml": true,
-      "title": "Reference Checker — Verify Citations Free, No Sign-Up",
-      "auditedAt": "2026-12-30T02:44:41.344Z",
-      "pillars": [
-        {
-          "id": "crawler",
-          "score": 30,
-          "maxScore": 30,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "ssr",
-          "score": 25,
-          "maxScore": 25,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "schema",
-          "score": 20,
-          "maxScore": 20,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "citation",
-          "score": 15,
-          "maxScore": 15,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "agent",
-          "score": 10,
-          "maxScore": 10,
-          "pct": 100,
-          "status": "pass"
-        }
-      ]
-    },
-    {
-      "domain": "geopatternlab.com",
-      "category": "Show HN Launch",
-      "score": 97,
-      "grade": "A+",
-      "httpStatus": 200,
-      "botHttpStatus": 200,
-      "wafBlockedAiBot": false,
-      "criticalBotsAllowed": 10,
-      "criticalBotsTotal": 10,
-      "visibleWordCount": 4510,
-      "suspectedCsrShell": false,
-      "hasJsonLd": true,
-      "jsonLdTypes": [
-        "Organization",
-        "Person",
-        "ImageObject",
-        "ContactPoint"
-      ],
-      "hasLlmsTxt": true,
-      "hasSitemapXml": true,
-      "title": "Free Pattern Makers & Math Simulations | GeoPatternLab",
-      "auditedAt": "2026-12-30T02:44:42.635Z",
-      "pillars": [
-        {
-          "id": "crawler",
-          "score": 30,
-          "maxScore": 30,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "ssr",
-          "score": 25,
-          "maxScore": 25,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "schema",
-          "score": 17,
-          "maxScore": 20,
-          "pct": 85,
-          "status": "pass"
-        },
-        {
-          "id": "citation",
-          "score": 15,
-          "maxScore": 15,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "agent",
-          "score": 10,
-          "maxScore": 10,
-          "pct": 100,
-          "status": "pass"
-        }
-      ]
-    },
     {
       "domain": "supabase.com",
       "category": "Database",
@@ -154,7 +32,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Supabase | The Postgres Development Platform",
-      "auditedAt": "2026-12-30T02:44:38.155Z",
+      "auditedAt": "2026-12-31T02:44:36.536Z",
       "pillars": [
         {
           "id": "crawler",
@@ -203,7 +81,7 @@
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
-      "visibleWordCount": 1964,
+      "visibleWordCount": 1781,
       "suspectedCsrShell": false,
       "hasJsonLd": true,
       "jsonLdTypes": [
@@ -215,7 +93,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Cal.com | Scheduling Software for Online Bookings",
-      "auditedAt": "2026-12-30T02:44:39.639Z",
+      "auditedAt": "2026-12-31T02:44:37.107Z",
       "pillars": [
         {
           "id": "crawler",
@@ -276,7 +154,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
-      "auditedAt": "2026-12-30T02:44:39.385Z",
+      "auditedAt": "2026-12-31T02:44:37.119Z",
       "pillars": [
         {
           "id": "crawler",
@@ -325,7 +203,7 @@
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
-      "visibleWordCount": 2199,
+      "visibleWordCount": 2201,
       "suspectedCsrShell": false,
       "hasJsonLd": true,
       "jsonLdTypes": [
@@ -337,7 +215,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Resend · Email for developers",
-      "auditedAt": "2026-12-30T02:44:38.721Z",
+      "auditedAt": "2026-12-31T02:44:36.782Z",
       "pillars": [
         {
           "id": "crawler",
@@ -398,7 +276,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Cloudflare: Build for the agent era",
-      "auditedAt": "2026-12-30T02:44:38.127Z",
+      "auditedAt": "2026-12-31T02:44:36.545Z",
       "pillars": [
         {
           "id": "crawler",
@@ -459,68 +337,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "A shared brain for your team and agents | Notion",
-      "auditedAt": "2026-12-30T02:44:40.905Z",
-      "pillars": [
-        {
-          "id": "crawler",
-          "score": 30,
-          "maxScore": 30,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "ssr",
-          "score": 25,
-          "maxScore": 25,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "schema",
-          "score": 17,
-          "maxScore": 20,
-          "pct": 85,
-          "status": "pass"
-        },
-        {
-          "id": "citation",
-          "score": 13,
-          "maxScore": 15,
-          "pct": 87,
-          "status": "pass"
-        },
-        {
-          "id": "agent",
-          "score": 8,
-          "maxScore": 10,
-          "pct": 80,
-          "status": "pass"
-        }
-      ]
-    },
-    {
-      "domain": "spawn.co",
-      "category": "Show HN Launch",
-      "score": 93,
-      "grade": "A+",
-      "httpStatus": 200,
-      "botHttpStatus": 200,
-      "wafBlockedAiBot": false,
-      "criticalBotsAllowed": 10,
-      "criticalBotsTotal": 10,
-      "visibleWordCount": 7192,
-      "suspectedCsrShell": false,
-      "hasJsonLd": true,
-      "jsonLdTypes": [
-        "WebApplication",
-        "Offer",
-        "WebSite",
-        "Organization"
-      ],
-      "hasLlmsTxt": true,
-      "hasSitemapXml": true,
-      "title": "Spawn: Your Place to Make Games with Friends",
-      "auditedAt": "2026-12-30T02:44:44.623Z",
+      "auditedAt": "2026-12-31T02:44:38.210Z",
       "pillars": [
         {
           "id": "crawler",
@@ -581,7 +398,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Agentic Infrastructure - Vercel",
-      "auditedAt": "2026-12-30T02:44:38.103Z",
+      "auditedAt": "2026-12-31T02:44:36.521Z",
       "pillars": [
         {
           "id": "crawler",
@@ -642,7 +459,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
-      "auditedAt": "2026-12-30T02:44:38.756Z",
+      "auditedAt": "2026-12-31T02:44:36.796Z",
       "pillars": [
         {
           "id": "crawler",
@@ -703,7 +520,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Polar — A billing platform for the intelligence era | Polar",
-      "auditedAt": "2026-12-30T02:44:39.923Z",
+      "auditedAt": "2026-12-31T02:44:37.397Z",
       "pillars": [
         {
           "id": "crawler",
@@ -764,7 +581,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Dub - The Modern Link Attribution Platform",
-      "auditedAt": "2026-12-30T02:44:39.319Z",
+      "auditedAt": "2026-12-31T02:44:37.100Z",
       "pillars": [
         {
           "id": "crawler",
@@ -813,7 +630,7 @@
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
-      "visibleWordCount": 475,
+      "visibleWordCount": 823,
       "suspectedCsrShell": false,
       "hasJsonLd": true,
       "jsonLdTypes": [
@@ -825,7 +642,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": false,
       "title": "Application Performance Monitoring & Error Tracking Software | Sentry",
-      "auditedAt": "2026-12-30T02:44:41.077Z",
+      "auditedAt": "2026-12-31T02:44:38.453Z",
       "pillars": [
         {
           "id": "crawler",
@@ -886,7 +703,7 @@
       "hasLlmsTxt": false,
       "hasSitemapXml": true,
       "title": "Webflow: The agentic web platform for modern businesses",
-      "auditedAt": "2026-12-30T02:44:40.558Z",
+      "auditedAt": "2026-12-31T02:44:38.413Z",
       "pillars": [
         {
           "id": "crawler",
@@ -946,7 +763,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Raycast - Your shortcut to everything",
-      "auditedAt": "2026-12-30T02:44:39.535Z",
+      "auditedAt": "2026-12-31T02:44:37.239Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1005,7 +822,7 @@
       "hasLlmsTxt": false,
       "hasSitemapXml": true,
       "title": "Figma: The collaborative canvas for design, code, and AI",
-      "auditedAt": "2026-12-30T02:44:41.100Z",
+      "auditedAt": "2026-12-31T02:44:38.219Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1045,66 +862,6 @@
       ]
     },
     {
-      "domain": "navii.dev",
-      "category": "Show HN Launch",
-      "score": 85,
-      "grade": "B+",
-      "httpStatus": 200,
-      "botHttpStatus": 200,
-      "wafBlockedAiBot": false,
-      "criticalBotsAllowed": 10,
-      "criticalBotsTotal": 10,
-      "visibleWordCount": 319,
-      "suspectedCsrShell": false,
-      "hasJsonLd": true,
-      "jsonLdTypes": [
-        "SoftwareApplication",
-        "Offer",
-        "Person"
-      ],
-      "hasLlmsTxt": true,
-      "hasSitemapXml": true,
-      "title": "Navii. A face for every user.",
-      "auditedAt": "2026-12-30T02:44:42.953Z",
-      "pillars": [
-        {
-          "id": "crawler",
-          "score": 30,
-          "maxScore": 30,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "ssr",
-          "score": 19,
-          "maxScore": 25,
-          "pct": 76,
-          "status": "warn"
-        },
-        {
-          "id": "schema",
-          "score": 13,
-          "maxScore": 20,
-          "pct": 65,
-          "status": "warn"
-        },
-        {
-          "id": "citation",
-          "score": 13,
-          "maxScore": 15,
-          "pct": 87,
-          "status": "pass"
-        },
-        {
-          "id": "agent",
-          "score": 10,
-          "maxScore": 10,
-          "pct": 100,
-          "status": "pass"
-        }
-      ]
-    },
-    {
       "domain": "anthropic.com",
       "category": "AI Lab",
       "score": 82,
@@ -1123,7 +880,7 @@
       "hasLlmsTxt": false,
       "hasSitemapXml": true,
       "title": "Home \\ Anthropic",
-      "auditedAt": "2026-12-30T02:44:38.829Z",
+      "auditedAt": "2026-12-31T02:44:36.880Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1172,7 +929,7 @@
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
-      "visibleWordCount": 648,
+      "visibleWordCount": 650,
       "suspectedCsrShell": false,
       "hasJsonLd": true,
       "jsonLdTypes": [
@@ -1182,7 +939,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": false,
       "title": "Earn your first dollar online with Gumroad",
-      "auditedAt": "2026-12-30T02:44:39.911Z",
+      "auditedAt": "2026-12-31T02:44:37.390Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1231,14 +988,14 @@
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
-      "visibleWordCount": 740,
+      "visibleWordCount": 741,
       "suspectedCsrShell": false,
       "hasJsonLd": false,
       "jsonLdTypes": [],
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Linear – Plan, build, and review software",
-      "auditedAt": "2026-12-30T02:44:38.216Z",
+      "auditedAt": "2026-12-31T02:44:36.554Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1278,6 +1035,123 @@
       ]
     },
     {
+      "domain": "bbboxstudio-a01d8.web.app",
+      "category": "Show HN Launch",
+      "score": 79,
+      "grade": "B+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 354,
+      "suspectedCsrShell": false,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "WebApplication",
+        "Offer",
+        "FAQPage",
+        "Question"
+      ],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "BBBoxStudio — Free FEFCO 0427 Mailer Box Dieline Generator (Real Board Thickness)",
+      "auditedAt": "2026-12-31T02:44:38.618Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 19,
+          "maxScore": 25,
+          "pct": 76,
+          "status": "warn"
+        },
+        {
+          "id": "schema",
+          "score": 16,
+          "maxScore": 20,
+          "pct": 80,
+          "status": "pass"
+        },
+        {
+          "id": "citation",
+          "score": 9,
+          "maxScore": 15,
+          "pct": 60,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "shopify.com",
+      "category": "Commerce",
+      "score": 79,
+      "grade": "B+",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 781,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Shopify: The All-in-One Commerce Platform for Businesses - Shopify",
+      "auditedAt": "2026-12-31T02:44:38.129Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 25,
+          "maxScore": 25,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 11,
+          "maxScore": 15,
+          "pct": 73,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
       "domain": "stripe.com",
       "category": "Fintech",
       "score": 78,
@@ -1294,7 +1168,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": false,
       "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
-      "auditedAt": "2026-12-30T02:44:38.149Z",
+      "auditedAt": "2026-12-31T02:44:36.498Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1343,14 +1217,14 @@
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
-      "visibleWordCount": 625,
+      "visibleWordCount": 626,
       "suspectedCsrShell": false,
       "hasJsonLd": false,
       "jsonLdTypes": [],
       "hasLlmsTxt": false,
       "hasSitemapXml": true,
       "title": "Hugging Face – The AI community building the future.",
-      "auditedAt": "2026-12-30T02:44:39.765Z",
+      "auditedAt": "2026-12-31T02:44:37.379Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1406,7 +1280,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Replicate - Run AI with an API",
-      "auditedAt": "2026-12-30T02:44:40.085Z",
+      "auditedAt": "2026-12-31T02:44:37.969Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1446,62 +1320,6 @@
       ]
     },
     {
-      "domain": "shopify.com",
-      "category": "Commerce",
-      "score": 76,
-      "grade": "B",
-      "httpStatus": 200,
-      "botHttpStatus": 200,
-      "wafBlockedAiBot": false,
-      "criticalBotsAllowed": 10,
-      "criticalBotsTotal": 10,
-      "visibleWordCount": 219,
-      "suspectedCsrShell": false,
-      "hasJsonLd": false,
-      "jsonLdTypes": [],
-      "hasLlmsTxt": true,
-      "hasSitemapXml": true,
-      "title": "Shopify: The All-in-One Commerce Platform for Businesses - Shopify",
-      "auditedAt": "2026-12-30T02:44:40.762Z",
-      "pillars": [
-        {
-          "id": "crawler",
-          "score": 30,
-          "maxScore": 30,
-          "pct": 100,
-          "status": "pass"
-        },
-        {
-          "id": "ssr",
-          "score": 22,
-          "maxScore": 25,
-          "pct": 88,
-          "status": "pass"
-        },
-        {
-          "id": "schema",
-          "score": 3,
-          "maxScore": 20,
-          "pct": 15,
-          "status": "fail"
-        },
-        {
-          "id": "citation",
-          "score": 11,
-          "maxScore": 15,
-          "pct": 73,
-          "status": "warn"
-        },
-        {
-          "id": "agent",
-          "score": 10,
-          "maxScore": 10,
-          "pct": 100,
-          "status": "pass"
-        }
-      ]
-    },
-    {
       "domain": "openai.com",
       "category": "AI Lab",
       "score": 73,
@@ -1511,14 +1329,14 @@
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
-      "visibleWordCount": 600,
+      "visibleWordCount": 601,
       "suspectedCsrShell": false,
       "hasJsonLd": false,
       "jsonLdTypes": [],
       "hasLlmsTxt": false,
       "hasSitemapXml": true,
       "title": "OpenAI | Research & Deployment",
-      "auditedAt": "2026-12-30T02:44:38.455Z",
+      "auditedAt": "2026-12-31T02:44:36.789Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1558,23 +1376,23 @@
       ]
     },
     {
-      "domain": "tailauth.pages.nakarmamana.ch",
+      "domain": "navix.run",
       "category": "Show HN Launch",
-      "score": 72,
+      "score": 70,
       "grade": "B",
       "httpStatus": 200,
       "botHttpStatus": 200,
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
-      "visibleWordCount": 1178,
+      "visibleWordCount": 722,
       "suspectedCsrShell": false,
       "hasJsonLd": false,
       "jsonLdTypes": [],
       "hasLlmsTxt": false,
-      "hasSitemapXml": false,
-      "title": "TailAuth — Approve sudo from your phone",
-      "auditedAt": "2026-12-30T02:44:42.158Z",
+      "hasSitemapXml": true,
+      "title": "Navix - GPU-accelerated terminal emulator written in Rust",
+      "auditedAt": "2026-12-31T02:44:38.765Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1585,9 +1403,9 @@
         },
         {
           "id": "ssr",
-          "score": 25,
+          "score": 22,
           "maxScore": 25,
-          "pct": 100,
+          "pct": 88,
           "status": "pass"
         },
         {
@@ -1599,17 +1417,17 @@
         },
         {
           "id": "citation",
-          "score": 14,
+          "score": 10,
           "maxScore": 15,
-          "pct": 93,
-          "status": "pass"
+          "pct": 67,
+          "status": "warn"
         },
         {
           "id": "agent",
-          "score": 0,
+          "score": 5,
           "maxScore": 10,
-          "pct": 0,
-          "status": "fail"
+          "pct": 50,
+          "status": "warn"
         }
       ]
     },
@@ -1630,7 +1448,7 @@
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "Framer: Free website builder and AI design agent",
-      "auditedAt": "2026-12-30T02:44:40.039Z",
+      "auditedAt": "2026-12-31T02:44:37.466Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1679,14 +1497,14 @@
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
-      "visibleWordCount": 6092,
+      "visibleWordCount": 6090,
       "suspectedCsrShell": false,
       "hasJsonLd": false,
       "jsonLdTypes": [],
       "hasLlmsTxt": true,
       "hasSitemapXml": true,
       "title": "",
-      "auditedAt": "2026-12-30T02:44:39.168Z",
+      "auditedAt": "2026-12-31T02:44:37.048Z",
       "pillars": [
         {
           "id": "crawler",
@@ -1726,14 +1544,186 @@
       ]
     },
     {
-      "domain": "perplexity.ai",
-      "category": "AI Search",
-      "score": 43,
+      "domain": "wordspies.com",
+      "category": "Show HN Launch",
+      "score": 64,
+      "grade": "C",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 99,
+      "suspectedCsrShell": true,
+      "hasJsonLd": true,
+      "jsonLdTypes": [
+        "VideoGame",
+        "Offer",
+        "Person"
+      ],
+      "hasLlmsTxt": true,
+      "hasSitemapXml": true,
+      "title": "Word Spies: the one-word clue game you play against AI",
+      "auditedAt": "2026-12-31T02:44:39.772Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 6,
+          "maxScore": 25,
+          "pct": 24,
+          "status": "fail"
+        },
+        {
+          "id": "schema",
+          "score": 10,
+          "maxScore": 20,
+          "pct": 50,
+          "status": "warn"
+        },
+        {
+          "id": "citation",
+          "score": 8,
+          "maxScore": 15,
+          "pct": 53,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 10,
+          "maxScore": 10,
+          "pct": 100,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "domain": "nudgeui.com",
+      "category": "Show HN Launch",
+      "score": 49,
+      "grade": "D",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 9,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 7,
+      "suspectedCsrShell": true,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "Nudge is a design panel for your codebase",
+      "auditedAt": "2026-12-31T02:44:39.435Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 28,
+          "maxScore": 30,
+          "pct": 93,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 3,
+          "maxScore": 25,
+          "pct": 12,
+          "status": "fail"
+        },
+        {
+          "id": "schema",
+          "score": 3,
+          "maxScore": 20,
+          "pct": 15,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 10,
+          "maxScore": 15,
+          "pct": 67,
+          "status": "warn"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "greenere.github.io",
+      "category": "Show HN Launch",
+      "score": 40,
       "grade": "F",
       "httpStatus": 200,
       "botHttpStatus": 200,
       "wafBlockedAiBot": false,
       "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 0,
+      "suspectedCsrShell": false,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": false,
+      "title": "",
+      "auditedAt": "2026-12-31T02:44:39.515Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 30,
+          "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 10,
+          "maxScore": 25,
+          "pct": 40,
+          "status": "fail"
+        },
+        {
+          "id": "schema",
+          "score": 0,
+          "maxScore": 20,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 0,
+          "maxScore": 15,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "agent",
+          "score": 0,
+          "maxScore": 10,
+          "pct": 0,
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "domain": "retrotechcollector.app",
+      "category": "Show HN Launch",
+      "score": 38,
+      "grade": "F",
+      "httpStatus": 200,
+      "botHttpStatus": 200,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 9,
       "criticalBotsTotal": 10,
       "visibleWordCount": 1,
       "suspectedCsrShell": true,
@@ -1741,14 +1731,14 @@
       "jsonLdTypes": [],
       "hasLlmsTxt": false,
       "hasSitemapXml": true,
-      "title": "Perplexity",
-      "auditedAt": "2026-12-30T02:44:38.716Z",
+      "title": "RetroTechCollector",
+      "auditedAt": "2026-12-31T02:44:38.944Z",
       "pillars": [
         {
           "id": "crawler",
-          "score": 30,
+          "score": 28,
           "maxScore": 30,
-          "pct": 100,
+          "pct": 93,
           "status": "pass"
         },
         {
@@ -1760,9 +1750,9 @@
         },
         {
           "id": "schema",
-          "score": 3,
+          "score": 0,
           "maxScore": 20,
-          "pct": 15,
+          "pct": 0,
           "status": "fail"
         },
         {
@@ -1782,14 +1772,14 @@
       ]
     },
     {
-      "domain": "bkmrk.it",
+      "domain": "demo.watchlog.io",
       "category": "Show HN Launch",
-      "score": 17,
+      "score": 31,
       "grade": "F",
       "httpStatus": 200,
       "botHttpStatus": 200,
       "wafBlockedAiBot": false,
-      "criticalBotsAllowed": 0,
+      "criticalBotsAllowed": 10,
       "criticalBotsTotal": 10,
       "visibleWordCount": 1,
       "suspectedCsrShell": true,
@@ -1797,154 +1787,154 @@
       "jsonLdTypes": [],
       "hasLlmsTxt": false,
       "hasSitemapXml": false,
-      "title": "bkmrk",
-      "auditedAt": "2026-12-30T02:44:42.063Z",
+      "title": "WatchLog",
+      "auditedAt": "2026-12-31T02:44:39.209Z",
       "pillars": [
         {
           "id": "crawler",
-          "score": 12,
+          "score": 30,
           "maxScore": 30,
+          "pct": 100,
+          "status": "pass"
+        },
+        {
+          "id": "ssr",
+          "score": 0,
+          "maxScore": 25,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "schema",
+          "score": 0,
+          "maxScore": 20,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 1,
+          "maxScore": 15,
+          "pct": 7,
+          "status": "fail"
+        },
+        {
+          "id": "agent",
+          "score": 0,
+          "maxScore": 10,
+          "pct": 0,
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "domain": "perplexity.ai",
+      "category": "AI Search",
+      "score": 14,
+      "grade": "F",
+      "httpStatus": 403,
+      "botHttpStatus": 403,
+      "wafBlockedAiBot": true,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 2,
+      "suspectedCsrShell": true,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": true,
+      "title": "Just a moment...",
+      "auditedAt": "2026-12-31T02:44:36.687Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 6,
+          "maxScore": 30,
+          "pct": 20,
+          "status": "fail"
+        },
+        {
+          "id": "ssr",
+          "score": 0,
+          "maxScore": 25,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "schema",
+          "score": 0,
+          "maxScore": 20,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 3,
+          "maxScore": 15,
+          "pct": 20,
+          "status": "fail"
+        },
+        {
+          "id": "agent",
+          "score": 5,
+          "maxScore": 10,
+          "pct": 50,
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "domain": "chuanqisun.github.io",
+      "category": "Show HN Launch",
+      "score": 12,
+      "grade": "F",
+      "httpStatus": 404,
+      "botHttpStatus": 404,
+      "wafBlockedAiBot": false,
+      "criticalBotsAllowed": 10,
+      "criticalBotsTotal": 10,
+      "visibleWordCount": 42,
+      "suspectedCsrShell": true,
+      "hasJsonLd": false,
+      "jsonLdTypes": [],
+      "hasLlmsTxt": false,
+      "hasSitemapXml": false,
+      "title": "Site not found &middot; GitHub Pages",
+      "auditedAt": "2026-12-31T02:44:38.586Z",
+      "pillars": [
+        {
+          "id": "crawler",
+          "score": 6,
+          "maxScore": 30,
+          "pct": 20,
+          "status": "fail"
+        },
+        {
+          "id": "ssr",
+          "score": 0,
+          "maxScore": 25,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "schema",
+          "score": 0,
+          "maxScore": 20,
+          "pct": 0,
+          "status": "fail"
+        },
+        {
+          "id": "citation",
+          "score": 6,
+          "maxScore": 15,
           "pct": 40,
           "status": "fail"
         },
         {
-          "id": "ssr",
-          "score": 0,
-          "maxScore": 25,
-          "pct": 0,
-          "status": "fail"
-        },
-        {
-          "id": "schema",
-          "score": 0,
-          "maxScore": 20,
-          "pct": 0,
-          "status": "fail"
-        },
-        {
-          "id": "citation",
-          "score": 3,
-          "maxScore": 15,
-          "pct": 20,
-          "status": "fail"
-        },
-        {
           "id": "agent",
-          "score": 2,
+          "score": 0,
           "maxScore": 10,
-          "pct": 20,
-          "status": "fail"
-        }
-      ]
-    },
-    {
-      "domain": "jessefredrickson.medium.com",
-      "category": "Show HN Launch",
-      "score": 11,
-      "grade": "F",
-      "httpStatus": 403,
-      "botHttpStatus": 403,
-      "wafBlockedAiBot": true,
-      "criticalBotsAllowed": 10,
-      "criticalBotsTotal": 10,
-      "visibleWordCount": 2,
-      "suspectedCsrShell": true,
-      "hasJsonLd": false,
-      "jsonLdTypes": [],
-      "hasLlmsTxt": false,
-      "hasSitemapXml": false,
-      "title": "Just a moment...",
-      "auditedAt": "2026-12-30T02:44:41.305Z",
-      "pillars": [
-        {
-          "id": "crawler",
-          "score": 6,
-          "maxScore": 30,
-          "pct": 20,
-          "status": "fail"
-        },
-        {
-          "id": "ssr",
-          "score": 0,
-          "maxScore": 25,
           "pct": 0,
-          "status": "fail"
-        },
-        {
-          "id": "schema",
-          "score": 0,
-          "maxScore": 20,
-          "pct": 0,
-          "status": "fail"
-        },
-        {
-          "id": "citation",
-          "score": 3,
-          "maxScore": 15,
-          "pct": 20,
-          "status": "fail"
-        },
-        {
-          "id": "agent",
-          "score": 2,
-          "maxScore": 10,
-          "pct": 20,
-          "status": "fail"
-        }
-      ]
-    },
-    {
-      "domain": "leanlean.fillinger.xyz",
-      "category": "Show HN Launch",
-      "score": 11,
-      "grade": "F",
-      "httpStatus": 403,
-      "botHttpStatus": 403,
-      "wafBlockedAiBot": true,
-      "criticalBotsAllowed": 10,
-      "criticalBotsTotal": 10,
-      "visibleWordCount": 2,
-      "suspectedCsrShell": true,
-      "hasJsonLd": false,
-      "jsonLdTypes": [],
-      "hasLlmsTxt": false,
-      "hasSitemapXml": false,
-      "title": "Just a moment...",
-      "auditedAt": "2026-12-30T02:44:41.286Z",
-      "pillars": [
-        {
-          "id": "crawler",
-          "score": 6,
-          "maxScore": 30,
-          "pct": 20,
-          "status": "fail"
-        },
-        {
-          "id": "ssr",
-          "score": 0,
-          "maxScore": 25,
-          "pct": 0,
-          "status": "fail"
-        },
-        {
-          "id": "schema",
-          "score": 0,
-          "maxScore": 20,
-          "pct": 0,
-          "status": "fail"
-        },
-        {
-          "id": "citation",
-          "score": 3,
-          "maxScore": 15,
-          "pct": 20,
-          "status": "fail"
-        },
-        {
-          "id": "agent",
-          "score": 2,
-          "maxScore": 10,
-          "pct": 20,
           "status": "fail"
         }
       ]
